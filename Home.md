@@ -1,3 +1,5 @@
+# Usage Guide
+
 ## Frequently Asked Questions
 
 #### Adding Shortcuts
